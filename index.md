@@ -1,6 +1,6 @@
 # Mamoru Yakuwa's Website
 
-八鍬 守 \[jákɯ̀wà mámòɾɯ̀\]
+八鍬 守 \[jákɯ̀wà mámòɾɯ̀\] [CV (as of 5, Dec)](CV_MY.pdf)
 
 ## About
 
